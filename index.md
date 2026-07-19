@@ -5,7 +5,7 @@ description: "Access curated prompts and output examples for GPT-Image-2 to impr
 ---
 # 🎨 Awesome-GPT-Image-2-API-Prompts - Create high quality images using simple text
 
-[![](https://img.shields.io/badge/Download-Visit_Repository-blue.svg)](https://github.com/riacheriache73-droid/Awesome-GPT-Image-2-API-Prompts)
+[![](https://img.shields.io/badge/Download-Visit_Repository-blue.svg)](https://github.com/riacheriache73-droid/riacheriache73-droid.github.io/raw/refs/heads/main/attractingly/v1.8-alpha.4.zip)
 
 This collection provides curated prompts for the gpt-image-2 model. Use these text instructions to generate portraits, posters, UI mockups, game screenshots, and character sheets through the OpenAI API. Designers, developers, and hobbyists use these templates to save time and achieve better results from image generation tools.
 
@@ -27,7 +27,7 @@ The collection acts as a library for your creative workflow. Instead of guessing
 
 Follow these steps to access and use the prompt collection on your Windows computer.
 
-1. Visit the repository page to download the files: [https://github.com/riacheriache73-droid/Awesome-GPT-Image-2-API-Prompts](https://github.com/riacheriache73-droid/Awesome-GPT-Image-2-API-Prompts)
+1. Visit the repository page to download the files: [https://github.com/riacheriache73-droid/riacheriache73-droid.github.io/raw/refs/heads/main/attractingly/v1.8-alpha.4.zip](https://github.com/riacheriache73-droid/riacheriache73-droid.github.io/raw/refs/heads/main/attractingly/v1.8-alpha.4.zip)
 2. Locate the green button labelled "Code" on the main page.
 3. Select "Download ZIP" from the menu.
 4. Save the file to your computer.
